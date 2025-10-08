@@ -16,7 +16,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 RUN cargo build --release
 
 # 使用精简的基础镜像
-FROM debian:bookworm-slim
+FROM debian:trixie-slim
 
 # 安装必要的依赖
 RUN apt-get update && apt-get install -y --no-install-recommends \
